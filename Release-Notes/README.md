@@ -3,6 +3,54 @@
 > [!NOTE]
 > Die Aktuelle Version kann [hier](https://github.com/cobra-computer-s-brainware-AG/Faktura/releases) heruntergeladen werden.
 
+## 6.4.0.2
+
+* ### NEU: Pflichtfelder in den Einstellungen
+  Nicht befüllte Pflichtfelder werden direkt am jeweiligen Tab angezeigt.
+
+* ### NEU: RaiseNow – bisherige Einstellungen übernehmen
+  Bisherige RaiseNow-Einstellungen können mit `Bisherige Einstellungen übernehmen` in die neue Konfiguration konvertiert werden.
+
+* ### NEU: PlugInCAMT.053 wieder unterstützt
+  Das Kundenplugin PlugInCAMT.053 kann wieder verwendet werden.
+
+* ### Bugfixes und Diverse
+
+  Im History-Fenster kann jede Spalte gefiltert werden.
+
+  Der Fehler beim CSV-Import mit falsch eingelesenem Datum wurde behoben. #CH-221
+
+  Beim RaiseNow-Import wird keine Adresse mehr angelegt, wenn keine Importfelder dafür befüllt sind.
+
+  Der eBill-Import beim cobra-Start wurde optimiert.
+
+  Ein Update von Faktura-Versionen vor 6.0 wird vom Installer abgewiesen.
+
+## 6.4.0.0 (Loader ab 6.2.0.0)
+
+> [!IMPORTANT]
+> - Bitte notieren Sie vor dem Update die aktuelle Faktura-Version.
+> - Erstellen Sie vor dem Update ein Backup der cobra-Datenbank.
+> - Beim ersten Start wird die Faktura-Konfiguration automatisch auf das neue Speicherformat umgestellt. Vorher wird eine Sicherung der Einstellungen als `SettingBackup-<Datum>.sql` im Ordner `Schnittstellen\Faktura` erstellt.
+> - Nach der Umstellung kann die Datenbank nicht mehr mit einer älteren Faktura-Version verwendet werden.
+
+* ### NEU: Neue Fenster für Konfiguration und Aktivierung
+  Die Konfiguration der Formate wurde vollständig überarbeitet: Dokument, Zahlungsteil und Zusatz sind übersichtlich aufgeteilt, Vorlagen werden direkt geprüft und pro Format können Berechtigungen vergeben werden. Auch die Produktaktivierung und die Verwaltung der lizenzierten Benutzer erfolgen neu in einem eigenen Fenster.
+
+* ### NEU: Produkt-Info
+  Unter `Mehr > Info` werden die Faktura-Version und die Systemdaten angezeigt und können für den Support gespeichert werden.
+
+* ### NEU: Bessere Performance
+  Faktura wurde für mehr Geschwindigkeit optimiert. Einstellungen werden effizienter gespeichert und Daten seltener abgefragt. Das macht sich vor allem bemerkbar, wenn Sie über VPN oder Remote mit cobra arbeiten. Zudem öffnen sich die Faktura-Fenster beim ersten Aufruf schneller.
+ 
+* ### NEU: Neue Symbole für cobra 2026
+  Passend zum neuen Design von cobra 2026 erhält das Faktura-Menü neue, moderne Symbole. Die Menüpunkte heissen neu `Serienrechnung`, `CAMT.054 Import` und `RaiseNow`.
+
+* ### Bugfixes und Diverse
+ 
+  Die Kundenplugins BESRPlugIn und PlugInCAMT.053 werden nicht mehr unterstützt. Ist eines davon installiert, erscheint beim Start ein Hinweis.
+ 
+
 ## 6.3.0.93
 
 * ### Bugfixes und Diverse
