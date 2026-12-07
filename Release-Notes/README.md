@@ -3,6 +3,29 @@
 > [!NOTE]
 > Die Aktuelle Version kann [hier](https://github.com/cobra-computer-s-brainware-AG/Faktura/releases) heruntergeladen werden.
 
+## 6.4.0.2
+
+* ### NEU: Pflichtfelder in den Einstellungen
+  Nicht befüllte Pflichtfelder werden direkt am jeweiligen Tab angezeigt.
+
+* ### NEU: RaiseNow – bisherige Einstellungen übernehmen
+  Bisherige RaiseNow-Einstellungen können mit `Bisherige Einstellungen übernehmen` in die neue Konfiguration konvertiert werden.
+
+* ### NEU: PlugInCAMT.053 wieder unterstützt
+  Das Kundenplugin PlugInCAMT.053 kann wieder verwendet werden. Der Import `CAMT.053 (BETA)` wurde entfernt.
+
+* ### Bugfixes und Diverse
+
+  Im History-Fenster kann jede Spalte gefiltert werden.
+
+  Der Fehler beim CSV-Import mit falsch eingelesenem Datum wurde behoben. #CH-221
+
+  Beim RaiseNow-Import wird keine Adresse mehr angelegt, wenn keine Importfelder dafür befüllt sind.
+
+  Der eBill-Import beim cobra-Start wurde optimiert.
+
+  Ein Update von Faktura-Versionen vor 6.0 wird vom Installer abgewiesen.
+
 ## 6.4.0.0 (Loader ab 6.2.0.0)
 
 > [!IMPORTANT]
