@@ -12,7 +12,7 @@
   Bisherige RaiseNow-Einstellungen können mit `Bisherige Einstellungen übernehmen` in die neue Konfiguration konvertiert werden.
 
 * ### NEU: PlugInCAMT.053 wieder unterstützt
-  Das Kundenplugin PlugInCAMT.053 kann wieder verwendet werden. Der Import `CAMT.053 (BETA)` wurde entfernt.
+  Das Kundenplugin PlugInCAMT.053 kann wieder verwendet werden.
 
 * ### Bugfixes und Diverse
 
