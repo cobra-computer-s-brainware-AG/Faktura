@@ -3,6 +3,14 @@
 > [!NOTE]
 > Die Aktuelle Version kann [hier](https://github.com/cobra-computer-s-brainware-AG/Faktura/releases) heruntergeladen werden.
 
+## 6.4.0.21
+
+* ### Bugfixes und Diverse
+
+  Der RaiseNow-Import bricht bei Zahlungen, die RaiseNow von der bisherigen Plattform übernommen hat, nicht mehr mit einem Fehler ab.
+
+  Beim RaiseNow-Import und beim Auslesen der Custom Parameter und Metadaten bleibt Faktura nicht mehr hängen. Bei einem Fehler von RaiseNow erscheint neu eine Meldung, und auch mehr als 10'000 Spenden werden vollständig geladen.
+
 ## 6.4.0.2
 
 * ### NEU: Pflichtfelder in den Einstellungen
