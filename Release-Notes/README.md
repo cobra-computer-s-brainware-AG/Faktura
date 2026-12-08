@@ -3,13 +3,19 @@
 > [!NOTE]
 > Die Aktuelle Version kann [hier](https://github.com/cobra-computer-s-brainware-AG/Faktura/releases) heruntergeladen werden.
 
+> [!IMPORTANT]
+> - Bitte notieren Sie vor dem Update die aktuelle Faktura-Version.
+> - Erstellen Sie vor dem Update ein Backup der cobra-Datenbank.
+> - Beim ersten Start wird die Faktura-Konfiguration automatisch auf das neue Speicherformat umgestellt. Vorher wird eine Sicherung der Einstellungen als `SettingBackup-<Datum>.sql` im Ordner `Schnittstellen\Faktura` erstellt.
+> - Nach der Umstellung kann die Datenbank nicht mehr mit einer älteren Faktura-Version verwendet werden.
+
 ## 6.4.0.21
 
 * ### Bugfixes und Diverse
 
   Der RaiseNow-Import bricht bei Zahlungen, die RaiseNow von der bisherigen Plattform übernommen hat, nicht mehr mit einem Fehler ab.
 
-  Beim RaiseNow-Import und beim Auslesen der Custom Parameter und Metadaten bleibt Faktura nicht mehr hängen. Bei einem Fehler von RaiseNow erscheint neu eine Meldung, und auch mehr als 10'000 Spenden werden vollständig geladen.
+  Beim RaiseNow-Import und beim Auslesen der Custom Parameter und Metadaten bleibt Faktura nicht mehr hängen. Bei einem Fehler von RaiseNow erscheint neu eine Meldung.
 
 ## 6.4.0.2
 
@@ -35,12 +41,6 @@
   Ein Update von Faktura-Versionen vor 6.0 wird vom Installer abgewiesen.
 
 ## 6.4.0.0 (Loader ab 6.2.0.0)
-
-> [!IMPORTANT]
-> - Bitte notieren Sie vor dem Update die aktuelle Faktura-Version.
-> - Erstellen Sie vor dem Update ein Backup der cobra-Datenbank.
-> - Beim ersten Start wird die Faktura-Konfiguration automatisch auf das neue Speicherformat umgestellt. Vorher wird eine Sicherung der Einstellungen als `SettingBackup-<Datum>.sql` im Ordner `Schnittstellen\Faktura` erstellt.
-> - Nach der Umstellung kann die Datenbank nicht mehr mit einer älteren Faktura-Version verwendet werden.
 
 * ### NEU: Neue Fenster für Konfiguration und Aktivierung
   Die Konfiguration der Formate wurde vollständig überarbeitet: Dokument, Zahlungsteil und Zusatz sind übersichtlich aufgeteilt, Vorlagen werden direkt geprüft und pro Format können Berechtigungen vergeben werden. Auch die Produktaktivierung und die Verwaltung der lizenzierten Benutzer erfolgen neu in einem eigenen Fenster.
