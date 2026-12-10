@@ -9,6 +9,14 @@
 > - Beim ersten Start wird die Faktura-Konfiguration automatisch auf das neue Speicherformat umgestellt. Vorher wird eine Sicherung der Einstellungen als `SettingBackup-<Datum>.sql` im Ordner `Schnittstellen\Faktura` erstellt.
 > - Nach der Umstellung kann die Datenbank nicht mehr mit einer älteren Faktura-Version verwendet werden.
 
+## 6.4.0.22
+
+* ### Bugfixes und Diverse
+
+  Beim RaiseNow-Import wird als Startdatum wieder der Tag des letzten Imports vorgeschlagen.
+
+  Die Verbindungen zu RaiseNow, Twingle und eBill wurden optimiert.
+
 ## 6.4.0.21
 
 * ### Bugfixes und Diverse
