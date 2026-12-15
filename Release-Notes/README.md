@@ -9,6 +9,14 @@
 > - Beim ersten Start wird die Faktura-Konfiguration automatisch auf das neue Speicherformat umgestellt. Vorher wird eine Sicherung der Einstellungen als `SettingBackup-<Datum>.sql` im Ordner `Schnittstellen\Faktura` erstellt.
 > - Nach der Umstellung kann die Datenbank nicht mehr mit einer älteren Faktura-Version verwendet werden.
 
+## 6.4.0.24
+
+* ### Bugfixes und Diverse
+
+  Der Fehler beim RaiseNow-Import wurde behoben. #CH-228
+
+  Beim CAMT-Import werden bereits eingelesene Dateien nicht mehr angezeigt. #CH-227
+
 ## 6.4.0.23
 
 * ### Bugfixes und Diverse
