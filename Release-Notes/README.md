@@ -15,7 +15,7 @@
 
   Der Fehler beim RaiseNow-Import wurde behoben. #CH-228
 
-  Beim CAMT-Import werden bereits eingelesene Dateien nicht mehr angezeigt. #CH-227
+  Beim CAMT-Import wird die Dateiliste nach dem Import aktualisiert. #CH-227
 
 ## 6.4.0.23
 
