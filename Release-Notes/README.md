@@ -9,6 +9,12 @@
 > - Beim ersten Start wird die Faktura-Konfiguration automatisch auf das neue Speicherformat umgestellt. Vorher wird eine Sicherung der Einstellungen als `SettingBackup-<Datum>.sql` im Ordner `Schnittstellen\Faktura` erstellt.
 > - Nach der Umstellung kann die Datenbank nicht mehr mit einer älteren Faktura-Version verwendet werden.
 
+## 6.4.0.23
+
+* ### Bugfixes und Diverse
+
+  Beim CAMT-Import wird bei einem Fehler neu die genaue Fehlermeldung ausgegeben.
+
 ## 6.4.0.22
 
 * ### Bugfixes und Diverse
